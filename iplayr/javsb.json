@@ -9,7 +9,7 @@
 "category": [{
 			"title": "最近更新",
 			"url0": "https://javsb.com/cn/javtype/new",
-			"url1": "https://javsb.com/cn/javtype/new?page=pg"
+			"url1": "https://javsb.com/cn/javtype/new?page={pg}"
 		}
 	],    
 "vod_node":"//div[contains(@class, 'thumbnail')]",
