@@ -1,0 +1,68 @@
+{
+"uuid":"6ed73adf-8c3e-46dd-a8cd-64a7dfe491d2",
+"title":"haopianwang",
+"episode_flag":true,
+"landscape_flag":false,
+"referer":"",
+"cf_flag":false,
+"open_with_safari_flag":true,
+"category": [{
+			"title": "电影",
+			"url0": "https://haopianwang.com/vodshow/1.html",
+			"url1": "https://haopianwang.com/vodshow/1/page/{pg}.html"
+		},
+		{
+			"title": "剧集",
+			"url0": "https://haopianwang.com/vodshow/2.html",
+			"url1": "https://haopianwang.com/vodshow/2/page/{pg}.html"
+		},
+			{
+			"title": "综艺",
+			"url0": "https://haopianwang.com/vodshow/3.html",
+			"url1": "https://haopianwang.com/vodshow/3/page/{pg}.html"
+		},
+     {
+			"title": "动漫",
+			"url0": "https://haopianwang.com/vodshow/4.html",
+			"url1": "https://haopianwang.com/vodshow/4/page/{pg}.html"
+		},
+                  {
+			"title": "短剧",
+			"url0": "https://haopianwang.com/vodshow/5.html",
+			"url1": "https://haopianwang.com/vodshow/5/page/{pg}.html"
+		},
+                  {
+			"title": "纪录片",
+			"url0": "https://haopianwang.com/vodshow/6.html",
+			"url1": "https://haopianwang.com/vodshow/6/page/{pg}.html"
+		}      
+	],    
+
+"vod_node":"//div[@class='hp-grid']/div[@class='hp-card']",
+"vod_info":"//div[@class='hp-card-sub']",
+"vod_score":"//span[@class='hp-card-badge-right']",
+"vod_title":"//div[@class='hp-card-title']",
+"vod_image_id":"//img/@data-fallback",
+"vod_image_regex":"",
+"vod_image_url":"{id}",
+"vod_link_id":"//a/@href",
+"vod_link_url":"https://haopianwang.com{id}",
+"play_regex":"",
+"play_url":"",
+"playlist_flag":true,
+"playlist_group_node":"//div[@class='hp-ep-grid']",
+"playlist_title":"//a",
+"playlist_link_id":"//a/@href",
+"playlist_link_url":"https://haopianwang.com{id}",
+"playlist_info":"//div[@class='hp-detail-meta']",
+"search_flag":true,
+"search_url_first_page":"https://haopianwang.com/vodsearch.html?wd={wd}",
+"search_url_other_page":"https://haopianwang.com/vodsearch.html?wd={wd}&page={pg}",
+"search_vod_node":"//div[@id='hp-search-grid']//div[@class='hp-card']",
+"search_vod_title":"//div[@class='hp-card-title']",
+"search_vod_image_id":"//img/@data-fallback",
+"search_vod_image_regex":"",
+"search_vod_image_url":"{id}",
+"search_vod_link_id":"//a/@href",
+"search_vod_link_url":"https://haopianwang.com{id}"
+}
