@@ -33,7 +33,7 @@
 "vod_title": "//div[@class='module-poster-item-title']",
 "vod_image_id": "//img/@data-original",
 "vod_image_regex": "",
-"vod_image_url": "https://www.youknow.tv{id}",
+"vod_image_url": "{id}",
 "vod_link_id": "//a/@href",
 "vod_link_url": "https://www.youknow.tv{id}",
 "play_regex": "",
@@ -51,7 +51,7 @@
 "search_vod_title": "//div[@class='module-card-item-title']/a",
 "search_vod_image_id": "//img/@data-original",
 "search_vod_image_regex": "",
-"search_vod_image_url": "https://www.youknow.tv{id}",
+"search_vod_image_url": "{id}",
 "search_vod_link_id": "//div[@class='module-card-item-title']/a/@href",
 "search_vod_link_url": "https://www.youknow.tv{id}"
 }
