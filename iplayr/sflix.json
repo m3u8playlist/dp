@@ -18,7 +18,7 @@
        
 	],    
 
-"vod_node":"//article[@class='movie-card']",
+ "vod_node":"//div[contains(@class, 'movie-card')]",
 "vod_info":"//span[@class='movie-year']",
 "vod_score":"//div[@class='movie-rating']//span",
 "vod_title":"//h2",
