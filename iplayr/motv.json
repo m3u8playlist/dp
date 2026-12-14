@@ -19,7 +19,7 @@
   "vod_link_id":"//a[contains(@class, 'hl-item-thumb')]/@href",
   "vod_link_url":"https://motv.app{id}",
   "vod_score":"",
-  "vod_info":"//span[@class='hl-lc-1 remarks']"
+  "vod_info":"//span[@class='hl-lc-1 remarks']",
 "play_regex":"InVybCI6IihodHRwc1teIl0rKQ==",
 "play_url":"{id}",
 "playlist_flag":false,
