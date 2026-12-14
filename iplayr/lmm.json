@@ -8,8 +8,8 @@
 "open_with_safari_flag":true,
   "category": [{
 			"title": "最近更新",
-			"url0": "https://www.lmm21.com/type/new.html",
-			"url1": "https://www.lmm21.com/type/new_{pg}.html"
+			"url0": "https://www.lmm21.com/label/new.html",
+			"url1": "https://www.lmm21.com/label/new/page/{pg}.html"
 		},
                {
 			"title": "动漫",
