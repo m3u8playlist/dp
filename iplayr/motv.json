@@ -6,29 +6,19 @@
 "referer":"https://motv.app/",
 "open_with_safari_flag":false,
 "category": [{
-			"title": "日本有码",
-			"url0": "https://motv.app/vodshow/20-----------/",
-			"url1": "https://motv.app/vodshow/20--------{pg}---/"
-		},
-  {
-			"title": "日本无码",
-			"url0": "https://motv.app/vodshow/50-----------/",
-			"url1": "https://motv.app/vodshow/50--------{pg}---/"
-		},
-  {
-			"title": "国产",
-			"url0": "https://motv.app/vodshow/41-----------/",
-			"url1": "https://motv.app/vodshow/41--------{pg}---/"
+			"title": "最新",
+			"url0": "https://motv.app/hk/label/vodclass.html?by=time&order=desc",
+			"url1": "https://motv.app/hk/label/vodclass/by/time/order/desc/page/{pg}.html"
 		}
 	],    
-"vod_node":"//div[contains(@class, 'movie-list-body flex')]//div[contains(@class, 'movie-list-item')]",
-"vod_info":"",
+"vod_node":"//ul[@class='hl-vod-list hl-cols-cfg clearfix']/li",
+"vod_info":"//span[@class='hl-lc-1 remarks']",
 "vod_score":"",
-"vod_title":"//div[contains(@class, 'movie-title')]",
-"vod_image_id":"//div[contains(@class, 'movie-post-lazyload')]/@data-original",
+"vod_title":"//a[contains(@class, 'hl-item-title')]",
+"vod_image_id":"//a[contains(@class, 'hl-item-thumb')]/@data-original",
 "vod_image_regex":"",
 "vod_image_url":"{id}",
-"vod_link_id":"//a/@href",
+"vod_link_id":"//a[contains(@class, 'hl-item-thumb')]/@href",
 "vod_link_url":"https://motv.app{id}",
 "play_regex":"InVybCI6IihodHRwc1teIl0rKQ==",
 "play_url":"{id}",
@@ -41,11 +31,11 @@
 "search_flag":true,
 "search_url_first_page":"https://motv.app/vodsearch/-------------/?wd={wd}",
 "search_url_other_page":"https://motv.app/vodsearch/{wd}----------{pg}---/",
-"search_vod_node":"//div[contains(@class, 'movie-list-body flex')]//div[contains(@class, 'vod-search-list')]",
-"search_vod_title":"//div[contains(@class, 'movie-title')]",
-"search_vod_image_id":"//div[contains(@class, 'movie-post-lazyload')]/@data-original",
+"search_vod_node":"//ul[contains(@class, 'hl-one-list')]",
+"search_vod_title":"//a[contains(@class, 'hl-item-title')]",
+"search_vod_image_id":"//a[contains(@class, 'hl-item-thumb')]/@data-original",
 "search_vod_image_regex":"",
 "search_vod_image_url":"{id}",
-"search_vod_link_id":"//a/@href",
+"search_vod_link_id":"//a[contains(@class, 'hl-item-thumb')]/@href",
 "search_vod_link_url":"https://motv.app{id}"
 }
