@@ -5,6 +5,7 @@
 "landscape_flag":false,
 "referer":"",
 "open_with_safari_flag":true,
+	"cf_flag":true,
 "category": [{
 			"title": "movie",
 			"url0": "https://ssflixhq.pro/latest-movies",
