@@ -13,9 +13,9 @@
 			"url1": "https://javsb.com/cn/javtype/new?page={pg}"
 		}
 	],    
-"vod_node":"//div[contains(@class, 'thumbnail')]",
+"vod_node":"//article",
 "vod_info":"",
-"vod_score":"//span[contains(@class, 'absolute')]",
+"vod_score":"//[contains(@class, 'javsb-media-duration')]",
 "vod_title":"//img/@alt",
 "vod_image_id":"//img/@src",
 "vod_image_regex":"",
@@ -33,7 +33,7 @@
 "search_flag":true,
 "search_url_first_page":"https://javsb.com/cn/search/{wd}",
 "search_url_other_page":"https://javsb.com/cn/search/{wd}?page={pg}",
-"search_vod_node":"//div[contains(@class, 'thumbnail')]",
+"search_vod_node":"//article",
 "search_vod_title":"//img/@alt",
 "search_vod_image_id":"//img/@src",
 "search_vod_image_regex":"",
