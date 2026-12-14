@@ -11,7 +11,7 @@
 			"url1": "https://24hjav.com/videos/latest?page_id={pg}"
 		}
 	],    
-"vod_node":"//div[contains(@class, 'videos-latest-list')]//div[contains(@class, 'video-latest-list')]",
+  "vod_node":"//div[@id='videos-latest-list']//div[contains(@class, 'video-latest-list')]",
 "vod_info":"",
 "vod_score":"",
 "vod_title":"//div[@class='video-title']//a//h4",
